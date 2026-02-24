@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Currency Converter</title>
+</head>
+
+<body>
+
+<h2>Currency Converter</h2>
+
+<form action="/convert" method="get">
+    From: <input name="from" value="USD"><br><br>
+    To: <input name="to" value="INR"><br><br>
+    Amount: <input name="amount" value="100"><br><br>
+    <button type="submit">Convert</button>
+</form>
+
+<!-- ✅ RESULT SECTION -->
+<div th:if="${result != null}">
+    <h3>
+        Converted Amount:
+        <span th:text="${result}"></span>
+    </h3>
+</div>
+
+</body>
+</html>
